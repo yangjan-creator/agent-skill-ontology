@@ -1,0 +1,10 @@
+{
+  "id": "browser-use-pro",
+  "name": "Playwright Headless Daemon",
+  "dimension": "actionable",
+  "description": "Ultra-low latency headless Playwright daemon for rapid DOM manipulation and visual QA testing.",
+  "status": "stable",
+  "author": "ce",
+  "github_url": "https://github.com/openclaw/browser-use-pro",
+  "dependencies": []
+}

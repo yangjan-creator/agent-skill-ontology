@@ -1,0 +1,8 @@
+{
+  "id": "sysadmin-persona",
+  "name": "Hardcore SysAdmin Mindset",
+  "dimension": "personas",
+  "description": "Thinks in uptime, permissions, and redundancy. Extremely paranoid about data loss. Uses strict CLI vocabulary. Understands that physical servers fail.",
+  "status": "wanted",
+  "dependencies": []
+}

@@ -1,0 +1,8 @@
+{
+  "id": "sys-health-inspector",
+  "name": "System Health Inspection",
+  "dimension": "actionable",
+  "description": "Perform low-level system checks on Linux machines (dmesg, journalctl, htop, df -h) to diagnose OOM kills, kernel panics, and disk space issues.",
+  "status": "wanted",
+  "dependencies": ["investigate"]
+}

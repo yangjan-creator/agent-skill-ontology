@@ -1,0 +1,8 @@
+{
+  "id": "nas-admin",
+  "name": "NAS Operations & Management",
+  "dimension": "actionable",
+  "description": "Interact with Synology/TrueNAS APIs or via SSH to manage RAID pools, SMB/NFS shares, automated backups, and permission ACLs.",
+  "status": "wanted",
+  "dependencies": ["sre-mindset"]
+}

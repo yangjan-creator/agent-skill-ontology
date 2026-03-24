@@ -1,0 +1,8 @@
+{
+  "id": "figma-automation",
+  "name": "Figma API Automation",
+  "dimension": "actionable",
+  "description": "Figma REST API wrapper to extract design tokens and auto-generate UI components.",
+  "status": "wanted",
+  "dependencies": ["eng-review"]
+}

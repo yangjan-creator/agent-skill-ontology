@@ -1,0 +1,8 @@
+{
+  "id": "vps-lobster-deploy",
+  "name": "VPS Lobster & OpenClaw Deployment",
+  "dimension": "templates",
+  "description": "The exact Ansible playbooks, systemd service files, and bash scripts required for an Agent to SSH into a raw VPS, install Bun/Node, and deploy the Lobster / OpenClaw daemon autonomously.",
+  "status": "wanted",
+  "dependencies": ["ssh-ops"]
+}
