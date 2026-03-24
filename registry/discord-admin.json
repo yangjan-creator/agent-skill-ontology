@@ -1,0 +1,8 @@
+{
+  "id": "discord-admin",
+  "name": "Discord Server Administration",
+  "dimension": "actionable",
+  "description": "Interact with the Discord API to create channels, manage roles, moderate spam, and orchestrate community events autonomously.",
+  "status": "wanted",
+  "dependencies": ["sre-mindset"]
+}
