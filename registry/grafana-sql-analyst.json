@@ -1,0 +1,8 @@
+{
+  "id": "grafana-sql-analyst",
+  "name": "Grafana & SQL Data Analysis",
+  "dimension": "actionable",
+  "description": "Connect to Grafana dashboards and execute correct SQL queries for data reconciliation.",
+  "status": "wanted",
+  "dependencies": []
+}

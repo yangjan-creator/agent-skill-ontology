@@ -1,0 +1,10 @@
+{
+  "id": "cloud-finops",
+  "name": "Infrastructure FinOps & Safety Locks",
+  "dimension": "actionable",
+  "description": "Identify idle resources, analyze cloud billing spikes, and enforce safety locks on destructive operations (e.g., dropping databases).",
+  "status": "wanted",
+  "dependencies": [
+    "cso"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "canary-deployment-ops",
+  "name": "CI/CD & Canary Deployments",
+  "dimension": "actionable",
+  "description": "Monitor PR status, resolve merge conflicts, and execute canary deployments with error rate monitoring.",
+  "status": "wanted",
+  "dependencies": []
+}

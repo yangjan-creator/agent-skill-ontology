@@ -1,0 +1,8 @@
+{
+  "id": "internal-api-docs",
+  "name": "Internal API Library & Gotchas",
+  "dimension": "templates",
+  "description": "Dynamic reference for internal tools and API gotchas to prevent AI hallucination.",
+  "status": "wanted",
+  "dependencies": []
+}

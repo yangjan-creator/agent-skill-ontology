@@ -1,0 +1,8 @@
+{
+  "id": "playwright-e2e-auth",
+  "name": "E2E E-commerce/Auth Flow Validation",
+  "dimension": "actionable",
+  "description": "Headless browser automation to run full signup or checkout flows and assert state.",
+  "status": "wanted",
+  "dependencies": []
+}

@@ -1,0 +1,8 @@
+{
+  "id": "skill-creator-guidelines",
+  "name": "Skill Creation Meta-Guidelines",
+  "dimension": "templates",
+  "description": "SOP for writing perfect skills: Gotchas section, Progressive Disclosure (sub-folders), Persistent Memory logs, and On-Demand Hooks (e.g., /careful mode).",
+  "status": "wanted",
+  "dependencies": []
+}

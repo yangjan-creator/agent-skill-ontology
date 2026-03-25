@@ -1,0 +1,10 @@
+{
+  "id": "incident-runbooks",
+  "name": "Automated Troubleshooting (Runbooks)",
+  "dimension": "cognitive",
+  "description": "Receive error logs, automatically invoke log querying tools, investigate root causes, and produce structured incident reports.",
+  "status": "wanted",
+  "dependencies": [
+    "investigate"
+  ]
+}

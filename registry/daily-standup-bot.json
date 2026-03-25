@@ -1,0 +1,8 @@
+{
+  "id": "daily-standup-bot",
+  "name": "Team Workflow Automation (Standups)",
+  "dimension": "actionable",
+  "description": "Aggregate GitHub PRs and ticketing systems to auto-generate daily team standup reports.",
+  "status": "wanted",
+  "dependencies": []
+}

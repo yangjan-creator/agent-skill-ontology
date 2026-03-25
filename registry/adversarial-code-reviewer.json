@@ -1,0 +1,10 @@
+{
+  "id": "adversarial-code-reviewer",
+  "name": "Adversarial AI Code Reviewer",
+  "dimension": "cognitive",
+  "description": "A hostile code reviewer that nitpicks PRs and enforces team-specific coding styles.",
+  "status": "wanted",
+  "dependencies": [
+    "eng-review"
+  ]
+}
